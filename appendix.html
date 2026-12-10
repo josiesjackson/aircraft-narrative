@@ -26,7 +26,26 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -282,8 +301,22 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#a.-data-sources" id="toc-a.-data-sources" class="nav-link active" data-scroll-target="#a.-data-sources">A. Data sources</a>
+  <ul class="collapse">
+  <li><a href="#what-i-did-to-the-data" id="toc-what-i-did-to-the-data" class="nav-link" data-scroll-target="#what-i-did-to-the-data">What I did to the data</a></li>
+  <li><a href="#known-limits" id="toc-known-limits" class="nav-link" data-scroll-target="#known-limits">Known limits</a></li>
+  <li><a href="#image-credits" id="toc-image-credits" class="nav-link" data-scroll-target="#image-credits">Image credits</a></li>
+  <li><a href="#sources-cited-in-the-story" id="toc-sources-cited-in-the-story" class="nav-link" data-scroll-target="#sources-cited-in-the-story">Sources cited in the story</a></li>
+  </ul></li>
+  <li><a href="#b.-authorship-and-ai-use" id="toc-b.-authorship-and-ai-use" class="nav-link" data-scroll-target="#b.-authorship-and-ai-use">B. Authorship and AI use</a></li>
+  <li><a href="#c.-group-contributions" id="toc-c.-group-contributions" class="nav-link" data-scroll-target="#c.-group-contributions">C. Group contributions</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
@@ -308,9 +341,69 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>Appendix</p>
+<section id="a.-data-sources" class="level2">
+<h2 class="anchored" data-anchor-id="a.-data-sources">A. Data sources</h2>
+<p>All route, airport, and airline data come from the OpenFlights project. The route data stopped updating in June 2014, so this story is a snapshot of that moment.</p>
+<ul>
+<li><strong>Routes:</strong> OpenFlights <code>routes.dat</code>, <a href="https://openflights.org/data" class="uri">https://openflights.org/data</a>. One row per airline route, including the aircraft types listed for it.</li>
+<li><strong>Airports:</strong> OpenFlights <code>airports.dat</code>, <a href="https://openflights.org/data" class="uri">https://openflights.org/data</a>. Used for airport names, cities, and coordinates.</li>
+<li><strong>Airlines:</strong> OpenFlights <code>airlines.dat</code>, <a href="https://openflights.org/data" class="uri">https://openflights.org/data</a>. Used to add airline names.</li>
+<li><strong>Aircraft groupings:</strong> a table I built that sorts the 165 aircraft codes in the data into 38 aircraft families (for example the Airbus A320 family) and 7 categories (for example narrowbody jet). It is included in the project files as <code>equipment_groups.csv</code>.</li>
+<li><strong>A380 operators:</strong> the list of airlines that flew the A380 by mid-2014</li>
+</ul>
+<p>OpenFlights data is published under the Open Database License.</p>
+<section id="what-i-did-to-the-data" class="level3">
+<h3 class="anchored" data-anchor-id="what-i-did-to-the-data">What I did to the data</h3>
+<ol type="1">
+<li><strong>Started with 67,663 route listings.</strong></li>
+<li><strong>Removed codeshares.</strong> A codeshare is a flight sold by one airline but flown by another. I removed 14,597 of them so each flight counts only for the airline that flies it. That left 53,066 routes.</li>
+<li><strong>Dropped routes without airport coordinates.</strong> 615 routes had an airport I could not place on the map, leaving 52,451 routes.</li>
+<li><strong>Split aircraft lists into separate rows.</strong> Some routes list more than one aircraft type, for example “319 320”. I made one row per aircraft type, which gives 71,478 route-aircraft listings. This is why the story talks about “listings” and not “routes.”</li>
+<li><strong>Grouped aircraft codes.</strong> I merged my grouping table so every listing has an aircraft family, a category, and a maker. Of the 71,478 listings, 1,089 use codes I was less sure about and marked “check.”</li>
+<li><strong>Added airline names.</strong> I matched routes to airlines using OpenFlights’ airline ID, because two-letter codes are reused by old airlines. About 20 small airlines had no ID, so they show their code instead of a name.</li>
+<li><strong>Cleaned the A380 data.</strong> The raw data lists six more airlines with A380 listings (JetBlue, American, Delta, US Airways, Finnair, and Ethiopian). They did not fly the A380 in 2014. Their rows are partner listings for flights operated by other airlines but not flagged as codeshares. I removed these 29 listings, leaving 150 listings across 10 airlines.</li>
+</ol>
+</section>
+<section id="known-limits" class="level3">
+<h3 class="anchored" data-anchor-id="known-limits">Known limits</h3>
+<ul>
+<li>The data is a 2014 snapshot, not a trend.</li>
+<li>A listing is an aircraft type on a route. It is not a count of flights, seats, passengers, or planes owned.</li>
+<li>OpenFlights is volunteer-maintained, and some partner listings are not flagged as codeshares, so counts are approximate.</li>
+</ul>
+</section>
+<section id="image-credits" class="level3">
+<h3 class="anchored" data-anchor-id="image-credits">Image credits</h3>
+<ul>
+<li>“A6-EDY A380 Emirates 31 jan 2013 jfk (cropped),” Maarten Visser, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, via <a href="PASTE THE COMMONS FILE PAGE URL">Wikimedia Commons</a>.</li>
+<li>“[TITLE OF SECOND IMAGE],” [AUTHOR], [LICENSE], via <a href="PASTE THE URL">Wikimedia Commons</a>.</li>
+</ul>
+</section>
+<section id="sources-cited-in-the-story" class="level3">
+<h3 class="anchored" data-anchor-id="sources-cited-in-the-story">Sources cited in the story</h3>
+<p>[<span class="citation" data-cites="osipov2025a380">Osipov (<a href="#ref-osipov2025a380" role="doc-biblioref">2025</a>)</span>]<span class="citation" data-cites="SouthwestAirlines2013">(<a href="#ref-SouthwestAirlines2013" role="doc-biblioref">Southwest Airlines Co. 2014</a>)</span><span class="citation" data-cites="Ryanair2014">(<a href="#ref-Ryanair2014" role="doc-biblioref">Ryanair Holdings plc 2014</a>)</span></p>
+<div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-osipov2025a380" class="csl-entry" role="listitem">
+Osipov, Daniel S. 2025. <span>“Why Airlines Don’t Want Their Airbus <span>A380s</span> Anymore.”</span> Simple Flying, September 15. <a href="https://simpleflying.com/why-airlines-dont-want-airbus-a380s-anymore/">https://simpleflying.com/why-airlines-dont-want-airbus-a380s-anymore/</a>.
+</div>
+<div id="ref-Ryanair2014" class="csl-entry" role="listitem">
+Ryanair Holdings plc. 2014. <em>2014 Annual Report</em>. Ryanair Holdings plc. <a href="https://investor.ryanair.com/wp-content/uploads/2015/04/2014-Annual-Reports-Annual-Report.pdf">https://investor.ryanair.com/wp-content/uploads/2015/04/2014-Annual-Reports-Annual-Report.pdf</a>.
+</div>
+<div id="ref-SouthwestAirlines2013" class="csl-entry" role="listitem">
+Southwest Airlines Co. 2014. <em>2013 Annual Report</em>. Form 10-K. Southwest Airlines Co. <a href="https://investors.southwest.com/sec-filings/all-sec-filings/content/0000092380-14-000010/luv-12312013x10k.htm">https://investors.southwest.com/sec-filings/all-sec-filings/content/0000092380-14-000010/luv-12312013x10k.htm</a>.
+</div>
+</div>
+</section>
+</section>
+<section id="b.-authorship-and-ai-use" class="level2">
+<h2 class="anchored" data-anchor-id="b.-authorship-and-ai-use">B. Authorship and AI use</h2>
+</section>
+<section id="c.-group-contributions" class="level2">
+<h2 class="anchored" data-anchor-id="c.-group-contributions">C. Group contributions</h2>
+<p>I completed this project individually.</p>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -399,7 +492,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/josiesjackson\.github\.io\/aircraft-narrative\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
