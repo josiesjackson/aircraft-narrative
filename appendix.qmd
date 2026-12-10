@@ -1,0 +1,11 @@
+---
+title: "Appendix"
+---
+```{python}
+#| include: false
+from airline_viz import *
+frames = clean_data()
+route_equip = frames["route_equip"]
+```
+
+Appendix

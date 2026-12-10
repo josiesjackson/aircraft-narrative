@@ -1,0 +1,169 @@
+equip_code,family,category,confidence
+320,Airbus A320 family,Narrowbody jet,high
+319,Airbus A320 family,Narrowbody jet,high
+321,Airbus A320 family,Narrowbody jet,high
+318,Airbus A320 family,Narrowbody jet,high
+32S,Airbus A320 family,Narrowbody jet,high
+32A,Airbus A320 family,Narrowbody jet,high
+32B,Airbus A320 family,Narrowbody jet,high
+32C,Airbus A320 family,Narrowbody jet,high
+738,Boeing 737 family,Narrowbody jet,high
+73H,Boeing 737 family,Narrowbody jet,high
+737,Boeing 737 family,Narrowbody jet,high
+73W,Boeing 737 family,Narrowbody jet,high
+73G,Boeing 737 family,Narrowbody jet,high
+733,Boeing 737 family,Narrowbody jet,high
+734,Boeing 737 family,Narrowbody jet,high
+735,Boeing 737 family,Narrowbody jet,high
+736,Boeing 737 family,Narrowbody jet,high
+739,Boeing 737 family,Narrowbody jet,high
+73C,Boeing 737 family,Narrowbody jet,high
+73J,Boeing 737 family,Narrowbody jet,high
+732,Boeing 737 family,Narrowbody jet,high
+73M,Boeing 737 family,Narrowbody jet,check
+73N,Boeing 737 family,Narrowbody jet,check
+73Q,Boeing 737 family,Narrowbody jet,check
+73R,Boeing 737 family,Narrowbody jet,check
+757,Boeing 757,Narrowbody jet,high
+752,Boeing 757,Narrowbody jet,high
+753,Boeing 757,Narrowbody jet,high
+75W,Boeing 757,Narrowbody jet,high
+75T,Boeing 757,Narrowbody jet,check
+717,"MD-80/90, DC-9 & 717",Narrowbody jet,high
+M80,"MD-80/90, DC-9 & 717",Narrowbody jet,high
+M82,"MD-80/90, DC-9 & 717",Narrowbody jet,high
+M83,"MD-80/90, DC-9 & 717",Narrowbody jet,high
+M87,"MD-80/90, DC-9 & 717",Narrowbody jet,high
+M88,"MD-80/90, DC-9 & 717",Narrowbody jet,high
+M90,"MD-80/90, DC-9 & 717",Narrowbody jet,high
+DC9,"MD-80/90, DC-9 & 717",Narrowbody jet,high
+D93,"MD-80/90, DC-9 & 717",Narrowbody jet,high
+330,Airbus A330,Widebody jet,high
+332,Airbus A330,Widebody jet,high
+333,Airbus A330,Widebody jet,high
+33X,Airbus A330,Widebody jet,high
+340,Airbus A340,Widebody jet,high
+342,Airbus A340,Widebody jet,high
+343,Airbus A340,Widebody jet,high
+345,Airbus A340,Widebody jet,high
+346,Airbus A340,Widebody jet,high
+388,Airbus A380,Widebody jet,high
+380,Airbus A380,Widebody jet,high
+AB6,Airbus A300/A310,Widebody jet,high
+AB4,Airbus A300/A310,Widebody jet,high
+310,Airbus A300/A310,Widebody jet,high
+313,Airbus A300/A310,Widebody jet,high
+744,Boeing 747,Widebody jet,high
+747,Boeing 747,Widebody jet,high
+74E,Boeing 747,Widebody jet,high
+74H,Boeing 747,Widebody jet,high
+74L,Boeing 747,Widebody jet,high
+74M,Boeing 747,Widebody jet,high
+74N,Boeing 747,Widebody jet,high
+74Y,Boeing 747,Widebody jet,high
+763,Boeing 767,Widebody jet,high
+767,Boeing 767,Widebody jet,high
+762,Boeing 767,Widebody jet,high
+764,Boeing 767,Widebody jet,high
+76W,Boeing 767,Widebody jet,high
+76F,Boeing 767,Widebody jet,check
+777,Boeing 777,Widebody jet,high
+772,Boeing 777,Widebody jet,high
+773,Boeing 777,Widebody jet,high
+77W,Boeing 777,Widebody jet,high
+77L,Boeing 777,Widebody jet,high
+77X,Boeing 777,Widebody jet,high
+787,Boeing 787,Widebody jet,high
+788,Boeing 787,Widebody jet,high
+M11,MD-11,Widebody jet,high
+M1F,MD-11,Widebody jet,high
+D1C,DC-10,Widebody jet,high
+IL9,Ilyushin Il-96,Widebody jet,high
+CRJ,Bombardier CRJ,Regional jet,high
+CR2,Bombardier CRJ,Regional jet,high
+CR7,Bombardier CRJ,Regional jet,high
+CR9,Bombardier CRJ,Regional jet,high
+CRK,Bombardier CRJ,Regional jet,high
+CRA,Bombardier CRJ,Regional jet,high
+E70,Embraer E-Jet,Regional jet,high
+E75,Embraer E-Jet,Regional jet,high
+E90,Embraer E-Jet,Regional jet,high
+E95,Embraer E-Jet,Regional jet,high
+EMJ,Embraer E-Jet,Regional jet,check
+ERJ,Embraer ERJ,Regional jet,high
+ER3,Embraer ERJ,Regional jet,high
+ER4,Embraer ERJ,Regional jet,high
+ERD,Embraer ERJ,Regional jet,high
+EMB,Embraer (unspecified),Regional jet,check
+100,Fokker jets,Regional jet,high
+F70,Fokker jets,Regional jet,high
+F28,Fokker jets,Regional jet,high
+146,BAe 146 / Avro RJ,Regional jet,high
+141,BAe 146 / Avro RJ,Regional jet,high
+142,BAe 146 / Avro RJ,Regional jet,high
+143,BAe 146 / Avro RJ,Regional jet,high
+AR1,BAe 146 / Avro RJ,Regional jet,high
+AR8,BAe 146 / Avro RJ,Regional jet,high
+ARJ,BAe 146 / Avro RJ,Regional jet,high
+SU9,Sukhoi Superjet,Regional jet,high
+FRJ,Dornier 328JET,Regional jet,check
+A81,Antonov An-148/158,Regional jet,check
+A58,Antonov An-148/158,Regional jet,check
+ATR,ATR 42/72,Turboprop,high
+AT4,ATR 42/72,Turboprop,high
+AT5,ATR 42/72,Turboprop,high
+AT7,ATR 42/72,Turboprop,high
+DH1,De Havilland Dash 8,Turboprop,high
+DH2,De Havilland Dash 8,Turboprop,high
+DH3,De Havilland Dash 8,Turboprop,high
+DH4,De Havilland Dash 8,Turboprop,high
+DH8,De Havilland Dash 8,Turboprop,high
+DH7,Other De Havilland Canada,Turboprop,check
+DHT,Other De Havilland Canada,Turboprop,check
+DHL,Other De Havilland Canada,Turboprop,check
+SF3,Saab 340/2000,Turboprop,high
+S20,Saab 340/2000,Turboprop,high
+F50,Fokker 50,Turboprop,high
+ATP,BAe ATP / Jetstream,Turboprop,high
+J31,BAe ATP / Jetstream,Turboprop,high
+J32,BAe ATP / Jetstream,Turboprop,high
+J41,BAe ATP / Jetstream,Turboprop,high
+BEH,Beechcraft 1900 / King Air,Turboprop,high
+BE1,Beechcraft 1900 / King Air,Turboprop,high
+BE9,Beechcraft 1900 / King Air,Turboprop,high
+EM2,Embraer 120 Brasilia,Turboprop,high
+SWM,Other turboprop,Turboprop,high
+SH6,Other turboprop,Turboprop,high
+D38,Other turboprop,Turboprop,high
+D28,Other turboprop,Turboprop,high
+L4T,Other turboprop,Turboprop,high
+CNC,Other turboprop,Turboprop,high
+PL2,Other turboprop,Turboprop,high
+AN4,Chinese/Russian turboprop,Turboprop,high
+A40,Chinese/Russian turboprop,Turboprop,high
+I14,Chinese/Russian turboprop,Turboprop,high
+YN2,Chinese/Russian turboprop,Turboprop,high
+YN7,Chinese/Russian turboprop,Turboprop,high
+MA6,Chinese/Russian turboprop,Turboprop,high
+TU3,Soviet-era jets (Tu/Yak),Legacy Soviet-era,high
+TU5,Soviet-era jets (Tu/Yak),Legacy Soviet-era,high
+T20,Soviet-era jets (Tu/Yak),Legacy Soviet-era,high
+YK2,Soviet-era jets (Tu/Yak),Legacy Soviet-era,high
+YK4,Soviet-era jets (Tu/Yak),Legacy Soviet-era,high
+BNI,Light piston / small,Light piston / small,check
+BNT,Light piston / small,Light piston / small,check
+CNA,Light piston / small,Light piston / small,check
+CN1,Light piston / small,Light piston / small,check
+CN2,Light piston / small,Light piston / small,check
+CNT,Light piston / small,Light piston / small,check
+BET,Light piston / small,Light piston / small,check
+BEC,Light piston / small,Light piston / small,check
+PA1,Light piston / small,Light piston / small,check
+PA2,Light piston / small,Light piston / small,check
+PAG,Light piston / small,Light piston / small,check
+DHP,Other De Havilland Canada,Turboprop,check
+NDE,Helicopter,Helicopter,check
+S76,Helicopter,Helicopter,check
+BH2,Helicopter,Helicopter,check
+CNJ,Unclear,Light piston / small,check
+SFB,Unclear,Light piston / small,check

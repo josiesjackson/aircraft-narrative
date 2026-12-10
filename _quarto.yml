@@ -1,0 +1,35 @@
+project:
+  type: website
+  resources: 
+     - plotly.min.js
+
+website:
+  title: "Built for the Job: Airlines' Aircraft Mixes"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: appendix.qmd
+        text: Appendix
+
+jupyter: dsan
+execute:
+  echo: false
+  warning: false
+  freeze: auto
+
+format:
+  html:
+    theme:
+      light: lux
+      dark: solar
+    include-in-header: 
+       - text: '<script src="plotly.min.js"></script>'
+    grid:
+      body-width: 1000px
+      margin-width: 250px
+    css: styles.css
+    toc: true
+
+
+
