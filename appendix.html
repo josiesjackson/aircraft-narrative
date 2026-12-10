@@ -349,7 +349,6 @@ div.csl-indent {
 <li><strong>Airports:</strong> OpenFlights <code>airports.dat</code>, <a href="https://openflights.org/data" class="uri">https://openflights.org/data</a>. Used for airport names, cities, and coordinates.</li>
 <li><strong>Airlines:</strong> OpenFlights <code>airlines.dat</code>, <a href="https://openflights.org/data" class="uri">https://openflights.org/data</a>. Used to add airline names.</li>
 <li><strong>Aircraft groupings:</strong> a table I built that sorts the 165 aircraft codes in the data into 38 aircraft families (for example the Airbus A320 family) and 7 categories (for example narrowbody jet). It is included in the project files as <code>equipment_groups.csv</code>.</li>
-<li><strong>A380 operators:</strong> the list of airlines that flew the A380 by mid-2014</li>
 </ul>
 <p>OpenFlights data is published under the Open Database License.</p>
 <section id="what-i-did-to-the-data" class="level3">
@@ -375,8 +374,8 @@ div.csl-indent {
 <section id="image-credits" class="level3">
 <h3 class="anchored" data-anchor-id="image-credits">Image credits</h3>
 <ul>
-<li>“A6-EDY A380 Emirates 31 jan 2013 jfk (cropped),” Maarten Visser, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, via <a href="PASTE THE COMMONS FILE PAGE URL">Wikimedia Commons</a>.</li>
-<li>“[TITLE OF SECOND IMAGE],” [AUTHOR], [LICENSE], via <a href="PASTE THE URL">Wikimedia Commons</a>.</li>
+<li>“A6-EDY A380 Emirates 31 jan 2013 jfk (cropped),” Maarten Visser, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:A6-EDY_A380_Emirates_31_jan_2013_jfk_(8442269364)_(cropped).jpg">Wikimedia Commons</a>.</li>
+<li>“ANA A320-200(JA8392) + ANA B737-800(JA55AN),” Kentara Iamato, CC BY-SA 2.0, via <a href="https://commons.wikimedia.org/wiki/File:ANA_A320-200%28JA8392%29_%2B_ANA_B737-800%28JA55AN%29_%285743211602%29.jpg">Wikimedia Commons</a>.</li>
 </ul>
 </section>
 <section id="sources-cited-in-the-story" class="level3">
@@ -493,7 +492,7 @@ Southwest Airlines Co. 2014. <em>2013 Annual Report</em>. Form 10-K. Southwest A
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/josiesjackson\.github\.io\/aircraft-narrative\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
