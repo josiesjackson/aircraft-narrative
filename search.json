@@ -18,7 +18,7 @@
     "href": "appendix.html#b.-authorship-and-ai-use",
     "title": "Appendix",
     "section": "B. Authorship and AI use",
-    "text": "B. Authorship and AI use"
+    "text": "B. Authorship and AI use\nI used an LLM, Claude, to restructure my explore notebook to reduce redundancy and streamline the process. I made the visualizations and cleaned the data, and then the LLM put it all into one .py file to be used on the final website. I also used an LLM to edit my narrative and ensure that there was a clear throughline. It did not generate the ideas."
   },
   {
     "objectID": "appendix.html#c.-group-contributions",
