@@ -1,11 +1,51 @@
 ---
 title: "Appendix"
+format: html
 ---
-```{python}
-#| include: false
-from airline_viz import *
-frames = clean_data()
-route_equip = frames["route_equip"]
-```
 
-Appendix
+## A. Data sources
+
+All route, airport, and airline data come from the OpenFlights project. The route data stopped updating in June 2014, so this story is a snapshot of that moment.
+
+- **Routes:** OpenFlights `routes.dat`, <https://openflights.org/data>. One row per airline route, including the aircraft types listed for it.
+- **Airports:** OpenFlights `airports.dat`, <https://openflights.org/data>. Used for airport names, cities, and coordinates.
+- **Airlines:** OpenFlights `airlines.dat`, <https://openflights.org/data>. Used to add airline names.
+- **Aircraft groupings:** a table I built that sorts the 165 aircraft codes in the data into 38 aircraft families (for example the Airbus A320 family) and 7 categories (for example narrowbody jet). It is included in the project files as `equipment_groups.csv`. 
+- **A380 operators:** the list of airlines that flew the A380 by mid-2014
+
+OpenFlights data is published under the Open Database License. 
+
+### What I did to the data
+
+1. **Started with 67,663 route listings.**
+2. **Removed codeshares.** A codeshare is a flight sold by one airline but flown by another. I removed 14,597 of them so each flight counts only for the airline that flies it. That left 53,066 routes.
+3. **Dropped routes without airport coordinates.** 615 routes had an airport I could not place on the map, leaving 52,451 routes.
+4. **Split aircraft lists into separate rows.** Some routes list more than one aircraft type, for example "319 320". I made one row per aircraft type, which gives 71,478 route-aircraft listings. This is why the story talks about "listings" and not "routes."
+5. **Grouped aircraft codes.** I merged my grouping table so every listing has an aircraft family, a category, and a maker. Of the 71,478 listings, 1,089 use codes I was less sure about and marked "check."
+6. **Added airline names.** I matched routes to airlines using OpenFlights' airline ID, because two-letter codes are reused by old airlines. About 20 small airlines had no ID, so they show their code instead of a name.
+7. **Cleaned the A380 data.** The raw data lists six more airlines with A380 listings (JetBlue, American, Delta, US Airways, Finnair, and Ethiopian). They did not fly the A380 in 2014. Their rows are partner listings for flights operated by other airlines but not flagged as codeshares. I removed these 29 listings, leaving 150 listings across 10 airlines.
+
+### Known limits
+
+- The data is a 2014 snapshot, not a trend.
+- A listing is an aircraft type on a route. It is not a count of flights, seats, passengers, or planes owned.
+- OpenFlights is volunteer-maintained, and some partner listings are not flagged as codeshares, so counts are approximate.
+
+### Image credits
+
+- "A6-EDY A380 Emirates 31 jan 2013 jfk (cropped)," Maarten Visser, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/), via [Wikimedia Commons](PASTE THE COMMONS FILE PAGE URL).
+- "[TITLE OF SECOND IMAGE]," [AUTHOR], [LICENSE], via [Wikimedia Commons](PASTE THE URL).
+
+### Sources cited in the story
+
+[@osipov2025a380][@SouthwestAirlines2013][@Ryanair2014]
+
+::: {#refs}
+:::
+
+## B. Authorship and AI use
+
+
+## C. Group contributions
+
+I completed this project individually.

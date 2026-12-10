@@ -20,6 +20,7 @@ execute:
 
 format:
   html:
+    bibliography: references.bib
     theme:
       light: lux
       dark: solar
@@ -30,6 +31,5 @@ format:
       margin-width: 250px
     css: styles.css
     toc: true
-
 
 

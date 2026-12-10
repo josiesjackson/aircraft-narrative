@@ -14,11 +14,13 @@ route_equip = frames["route_equip"]
 
 Look up at a busy airport and it can seem like every plane is the same plane. In some ways, it is. In this snapshot of the world's airline routes, two aircraft families, the Airbus A320 family and the Boeing 737 family, account for nearly two out of every three aircraft listings (64%). At least one of them shows up at 334 of the 562 airlines in the data.
 
-Boeing and Airbus are the two largest makers of commercial aircraft, and both sell planes in families: variants built on the same design that mostly differ in how many passengers they carry. The A320 family includes the A319, A320, and A321. The 737 family includes models like the 737-700 and 737-800. All of these are narrowbody jets, which means one aisle down the middle of the cabin.
+Boeing and Airbus are the two largest makers of commercial aircraft, and both sell planes in families, which are variants built on the same design that mostly differ in how many passengers they carry. The A320 family includes the A319, A320, and A321. The 737 family includes models like the 737-700 and 737-800. All of these are narrowbody jets, which means they have one aisle down the middle of the cabin.
 
-So if most airlines are flying the same two planes, how do airlines end up looking so different from each other? That is the question this story follows: how do different airlines use aircraft families? The pattern that emerges is that an airline's aircraft mix works like a fingerprint. It reflects what job the airline is doing: how far it flies, what kind of airports it serves, and how its business is built.
+![An ANA Airbus A320 and Boeing 737-800. Photo: Kentara Iamato, CC BY-SA 2.0, via Wikimedia Commons.](images/a320-b737.jpg)
 
-A note on the date before we start. The data comes from OpenFlights and stops in June 2014, so this is a snapshot of one moment, not a trend over time. It lists which aircraft types appear on which routes. When this story says "listings," it means one aircraft type on one route. It does not count flights, seats, or passengers, and it does not tell us how many planes an airline owns. Codeshare routes, where one airline sells seats on another airline's flight, are removed so each flight is only counted for the airline that flies it.
+So if most airlines are flying the same two planes, how do airlines end up looking so different from each other? That is the question this story follows: how do different airlines use aircraft families? The pattern that emerges is that an airline's aircraft mix works like a fingerprint. It reflects what job the airline is doing, and what they prioritize. How far it flies, what kind of airports it serves, and how its business is built.
+
+*A note on the data before we start. The data comes from OpenFlights and stops in June 2014, so this is a snapshot of one moment, not a trend over time. It lists which aircraft types appear on which routes. When this story says "listings," it means one aircraft type on one route. It does not count flights, seats, or passengers, and it does not tell us how many planes an airline owns. Codeshare routes, where one airline sells seats on another airline's flight, are removed so each flight is only counted for the airline that flies it.*
 
 ```{python}
 show(fig_top_families(route_equip))
@@ -26,13 +28,13 @@ show(fig_top_families(route_equip))
 
 *Figure 1. The A320 and 737 families dwarf every other aircraft family in the data.*
 
-Figure 1 shows how lopsided the sky is. The A320 family has about 24,200 listings and the 737 family has about 21,400. The next closest family, the Airbus A330, has about 3,000. Narrowbody jets make up 69% of all listings, while widebody jets, the larger two-aisle planes used on long routes, are only about 13%. Narrowbodies are the workhorses, which makes the rest of the story more interesting: where do they stop being the right tool?
+Figure 1 shows the lopsidedness of the sky. The A320 family has about 24,200 listings and the 737 family has about 21,400. The next closest family, the Airbus A330, only has about 3,000. Narrowbody jets make up 69% of all listings, while widebody jets, the larger planes that have 2 aisles that run through the plane, are only about 13%. If narrowbodies seem to be the workhorses, the question that guides the rest of the story is: when are they not the best option?
 
 ## Where do these planes fly?
 
 The size of an aircraft sorts routes by distance. The median narrowbody listing covers about 1,300 km. The median widebody listing covers about 4,900 km, nearly four times as far. Regional jets, like the CRJ-700 or the Embraer E-175, come in around 700 km, and turboprops, the small propeller planes serving the smallest airports, around 340 km.
 
-The map below lets you see that for yourself. Use the dropdown to switch between aircraft categories. Start with the narrowbody routes, which cover much of the world but cluster inside continents. Then switch to widebody jets and the picture changes: the oceans fill in. Only 11% of widebody listings stay inside one country, compared with 48% of narrowbody listings. The Atlantic gets much busier with planes like the Boeing 777 and the Airbus A330, the two most common widebody families in these data.
+The map below lets explore this fact. Use the dropdown to switch between aircraft categories. Start with the narrowbody routes, which cover much of the world but cluster inside continents. Then switch to widebody jets and the oceans fill in. Only 11% of widebody listings stay inside one country, compared with 48% of narrowbody listings. The Atlantic gets much busier with planes like the Boeing 777 and the Airbus A330, which are the two most common widebody families in these data.
 
 ```{python}
 show(fig_route_map(route_equip))
@@ -42,11 +44,11 @@ show(fig_route_map(route_equip))
 
 Regional jets never cross oceans. The longest regional jet route in the data is about 4,300 km, a São Paulo–Quito listing, and none go beyond 5,000 km. These are the planes that connect smaller airports to bigger hubs.
 
-Narrowbodies can break the pattern, though. Of the 343 narrowbody listings longer than 4,500 km, 191 are the Boeing 757, a narrowbody built with unusually long range. United's Newark–Berlin Tegel route is one example in the data. It is a reminder that "narrowbody" is not a synonym for "short-haul," but rather just a trend.
+This isn't a hard rule though, as some narrowbodies can break the pattern. Of the 343 narrowbody listings longer than 4,500 km, 191 are the Boeing 757, which is a narrowbody built with unusually long range. It is a reminder that "narrowbody" is not a synonym for "short-haul," but rather just a trend.
 
 ## Which airlines stick to one plane?
 
-Some airlines take the A320-and-737 idea to its extreme. Ryanair (FR), the Irish budget airline, lists only the Boeing 737 family across about 2,500 route listings. Southwest (WN) is the same: all 737s. easyJet (U2) lists only the A320 family. These airlines fly short routes inside a single region, so they have no need for widebodies to cross oceans, and using one aircraft type everywhere is simple [source needed for why airlines prefer a single type]. They are not unusual. Across the whole dataset, 254 of 562 airlines (45%) list just one aircraft family.
+Some airlines take the A320-and-737 idea to its extreme.Ryanair (FR), the Irish budget airline, lists only the Boeing 737 family across about 2,500 route listings. Southwest (WN) is the same: all 737s. easyJet (U2) lists only the A320 family. These airlines fly short routes inside a single region, so they have no need for widebodies to cross oceans. Across the whole dataset, 254 of 562 airlines (45%) list just one aircraft family.
 
 Then there are airlines at the other end. US Airways (US), American (AA), and Delta (DL) each list 15 different aircraft families.
 
@@ -56,7 +58,7 @@ show(fig_airline_categories(route_equip, n=10))
 
 *Figure 3. Ryanair and Southwest are all narrowbody. The biggest U.S. airlines mix several categories.*
 
-Figure 3 breaks the ten biggest airlines into categories. Ryanair is a single block of narrowbodies. US Airways has a much bigger regional-jet slice than the others, 27% of its listings compared with 10% or less at American and Delta, which fits an airline built around many short hops to smaller airports. American and Delta have widebody slices of 14% and 13%, a sign of their long international routes.
+Figure 3 breaks the ten biggest airlines into categories. Ryanair is a single block of narrowbodies. US Airways has a much bigger regional-jet slice than the others, with 27% of its listings compared with 10% or less at American and Delta. It reflects US Airways job of connecting smaller regional airports with larger US hubs. American and Delta have widebody slices of 14% and 13%, a sign of their long international routes.
 
 The heatmap below zooms in from categories to individual families. Hover over any square to see how many listings an airline has for each family. A column that lights up for nearly every airline is a family everyone uses, and a row that lights up in one spot is an airline that picked one plane and stuck with it.
 
@@ -71,13 +73,15 @@ show(fig_manufacturer_mix(route_equip, n=15))
 ```
 *Figure 5. Aircraft manufacturer mix across the 15 largest airlines.*
 
-An airline's aircraft mix is not simply a reflection of the routes it operates. It can also reflect deliberate business decisions. Southwest's 2013 annual report identifies its single-type Boeing 737 fleet as an important contributor to its low-cost operating structure, reducing the complexity of training, maintenance, and scheduling. Ryanair describes similar advantages in its 2014 annual report. These examples suggest that aircraft standardization is itself a strategic priority, and that an airline's existing aircraft mix may influence which manufacturers are realistic competitors for future orders.
+An airline's aircraft mix is not simply a reflection of the routes it operates. It can also reflect deliberate business decisions. Southwest's 2013 annual report identifies its use of a single aircraft type, the Boeing 737, as an important contributor to its low-cost operating structure, simplifying scheduling, maintenance, flight operations, and training activities [@SouthwestAirlines2013]. Ryanair describes similar advantages in its 2014 annual report, explaining that operating a single aircraft type helps limit personnel training, spare parts, and maintenance costs while providing greater flexibility in scheduling crews and equipment [@Ryanair2014]. These examples suggest that aircraft standardization is a strategic priority, and that an airline's existing aircraft mix may influence which manufacturers are realistic competitors for future orders.
 
 ## What about the outliers?
 
-The Airbus A380 is the largest passenger plane in the world, often called the "double-decker" for its two full passenger decks. It is also rare. The data has only 150 A380 listings across 10 airlines and 36 airports, compared with about 21,400 listings for the 737 family. Airlines have been cautious about the A380 partly because of its expense and the difficulty of filling it on most routes [source needed], though the data can tell us who flies it, not why.
+The Airbus A380 is the largest passenger plane in the world, often called the "double-decker" for its two full passenger decks. It is rare. The data has only 150 A380 listings across 10 airlines and 36 airports, compared with about 21,400 listings for the 737 family. Airlines have been cautious about the A380 partly because of its expense and the difficulty of filling it on most routes [@osipov2025a380].
 
-One note on the data: six more airlines, including JetBlue, American, and Delta, appear with A380 listings in the raw data. They did not fly the plane themselves in 2014. Their rows are partner listings for flights operated by other airlines, so they are removed here [cite source for the list of A380 operators].
+![An Emirates A380 at New York JFK. Photo: Maarten Visser, CC BY-SA 2.0, via Wikimedia Commons.](images/a380.jpg){fig-alt="Emirates A380 on the ground at JFK" width="70%"}
+
+One note on the data: six more airlines, including JetBlue, American, and Delta, appear with A380 listings in the raw data. They did not fly the plane themselves in 2014. Their rows are partner listings for flights operated by other airlines, so they are removed here.
 
 ```{python}
 show(fig_a380_airlines(route_equip))
@@ -99,7 +103,7 @@ Dubai International (DXB), Emirates' home hub, is the largest endpoint, and 48 o
 
 ## What this snapshot can and can't tell us
 
-The June 2014 cutoff is particularly significant because the commercial aviation industry was approaching a new generation of aircraft. atar Airways introduced the Airbus A350 into commercial service in January 2015, followed by the A320neo in 2016 and Boeing 737 MAX in 2017. These developments continued the competition between Airbus and Boeing in both the narrowbody and widebody markets. Meanwhile, the eventual end of A380 deliveries in 2021 raises questions about the long-term viability of the very large aircraft that once represented the future of long-haul aviation. The patterns in this dataset therefore capture the industry before several major technological and strategic changes. Also, in 2015, US Airways and American Airlines merged.
+The June 2014 cutoff is particularly significant because the commercial aviation industry was approaching a new generation of aircraft. Qatar Airways introduced the Airbus A350 into commercial service in January 2015, followed by the A320neo in 2016 and Boeing 737 MAX in 2017. These developments continued the competition between Airbus and Boeing in both the narrowbody and widebody markets. Meanwhile, the eventual end of A380 deliveries in 2021 raises questions about the long-term viability of the very large aircraft that once represented the future of long-haul aviation. The patterns in this dataset therefore capture the industry before several major technological and strategic changes. Also, in 2015, US Airways and American Airlines merged.
 
 There are also limits inside the snapshot. A listing is a plane type on a route, not a count of flights, so Ryanair's 2,500 listings do not mean it moved more passengers than any other airline. The data is also volunteer-maintained, and some partner listings are not flagged as codeshares, as the A380 section showed. Counts for the largest families are reliable in broad terms, but small numbers should be read with caution.
 
